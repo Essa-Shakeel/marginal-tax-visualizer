@@ -1,0 +1,14 @@
+{
+  "name": "marginal-tax-visualizer",
+  "version": "1.0.0",
+  "description": "See which bracket each dollar falls in, and why a raise never lowers your take-home.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/marginal-tax-visualizer/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}

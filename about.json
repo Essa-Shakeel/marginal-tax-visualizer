@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Tax by bracket with the marginal rate on the next dollar and the average rate on all income",
+    "Example table that merges federal and Ontario thresholds into one set of brackets",
+    "Editable bracket table for any custom set of rates",
+    "Raise calculator showing the extra tax and the take-home change",
+    "Stacked bar of income split across the brackets it reaches"
+  ],
+  "how": "Tax is the sum of `income in bracket x rate` over every bracket, so `tax = sum(min(income, next threshold) - threshold) x rate`, floored at zero after any credit. Average rate is `tax / income`. The marginal rate is the rate of the bracket the next dollar falls in.",
+  "topics": ["marginal-tax-rate", "income-tax", "tax-brackets", "canada", "personal-finance"]
+}
